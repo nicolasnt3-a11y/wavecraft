@@ -89,6 +89,8 @@ pub struct AppState {
     refreshing: bool,
     /// Détection de position en arrière-plan (IP).
     locating: Option<Receiver<Result<crate::antenna::Position>>>,
+    /// Suivi temps réel de l'alignement du dipôle (SNR, pic et cap optionnel).
+    pub alignment: crate::antenna::AlignmentTracker,
     /// File audio secondaire, pour le serveur web.
     tap: Option<crate::audio::AudioSink>,
     /// Incrémenté à chaque démarrage du moteur : la sortie audio sait ainsi
@@ -120,6 +122,7 @@ impl AppState {
             inbox: None,
             refreshing: false,
             locating: None,
+            alignment: crate::antenna::AlignmentTracker::new(),
             tap: None,
             generation: 0,
         };
@@ -478,6 +481,21 @@ impl AppState {
                 Err(TryRecvError::Disconnected) => self.locating = None,
             }
         }
+
+        if let Some(status) = self.status() {
+            if status.running {
+                self.alignment.update(
+                    &status.spectrum,
+                    status.sample_rate,
+                    status.bandwidth_hz,
+                    status.frequency_hz,
+                );
+            } else {
+                self.alignment.clear_signal();
+            }
+        } else {
+            self.alignment.clear_signal();
+        }
     }
 
     /// Lance la géolocalisation par IP en arrière-plan.
@@ -506,6 +524,14 @@ impl AppState {
             .and_then(|s| crate::antenna::resolve_transmitter(&s.location))
             .unwrap_or_else(crate::antenna::default_reference_tx);
         Some(crate::antenna::guidance(user, &tx))
+    }
+
+    /// Instantané d'alignement en temps réel du dipôle pour la station donnée.
+    pub fn alignment_snapshot(&self, station_id: Option<&str>) -> crate::antenna::AlignmentSnapshot {
+        let target_axis = self
+            .antenna_guidance(station_id)
+            .map(|g| g.wire_axis_deg);
+        self.alignment.snapshot(target_axis)
     }
 
     /// Programme ou annule un enregistrement automatique pour un créneau donné.
@@ -739,6 +765,9 @@ impl AppState {
             })
             .collect();
 
+        let antenna_guidance = self.antenna_guidance(station.as_deref());
+        let antenna_alignment = self.alignment_snapshot(station.as_deref());
+
         link.set_audio(self.tap.clone());
         link.publish(Snapshot {
             status,
@@ -749,6 +778,8 @@ impl AppState {
             message: self.message.clone(),
             morse_text,
             log,
+            antenna_guidance,
+            antenna_alignment,
         });
     }
 
@@ -782,6 +813,17 @@ impl AppState {
                 }
                 Request::Volume(volume) => {
                     self.set_volume(volume);
+                    Ok(())
+                }
+                Request::SetAntennaHeading {
+                    heading_deg,
+                    from_sensor,
+                } => {
+                    self.alignment.set_heading(heading_deg, from_sensor);
+                    Ok(())
+                }
+                Request::ResetAntennaPeak => {
+                    self.alignment.reset_peak();
                     Ok(())
                 }
                 Request::Refresh => {

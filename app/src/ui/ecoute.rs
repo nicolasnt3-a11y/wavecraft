@@ -153,7 +153,7 @@ pub fn show(app: &mut super::App, ui: &mut egui::Ui) {
         190.0
     };
     if app.show_antenna {
-        reserve += 185.0;
+        reserve += 235.0;
     }
     let hauteur = (ui.available_height() - reserve).clamp(150.0, 430.0);
     if let Some(target_hz) = app.waterfall.show_interactive(

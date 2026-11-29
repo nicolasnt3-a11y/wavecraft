@@ -16,6 +16,7 @@
 use std::sync::mpsc::{Receiver, Sender, channel};
 use std::sync::{Arc, Mutex, RwLock};
 
+use crate::antenna::{AlignmentSnapshot, Guidance};
 use crate::audio::AudioSink;
 use crate::dsp::Mode;
 use crate::engine::Status;
@@ -36,6 +37,13 @@ pub enum Request {
     ClearMorse,
     Recording(bool),
     Volume(f32),
+    /// Cap du dipôle envoyé en temps réel par la boussole du téléphone (0..360°).
+    SetAntennaHeading {
+        heading_deg: Option<f64>,
+        from_sensor: bool,
+    },
+    /// Réinitialise le pic de l'assistant d'alignement d'antenne.
+    ResetAntennaPeak,
     Refresh,
     Stop,
 }
@@ -66,6 +74,10 @@ pub struct Snapshot {
     pub morse_text: String,
     /// Dernières sessions du journal.
     pub log: Vec<LogRow>,
+    /// Orientation théorique vers l'émetteur de la station en cours.
+    pub antenna_guidance: Option<Guidance>,
+    /// Mesure d'alignement en temps réel du dipôle.
+    pub antenna_alignment: AlignmentSnapshot,
 }
 
 /// Poignée partagée par le fil propriétaire et le serveur.

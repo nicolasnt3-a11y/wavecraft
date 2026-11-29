@@ -260,6 +260,7 @@ fn nom_de_machine() -> Option<String> {
 fn routeur(etat: Etat) -> Router {
     Router::new()
         .route("/", get(accueil))
+        .route("/antenne", get(antenne_page))
         .route("/entrer", post(entrer))
         .route("/api/etat", get(api_etat))
         .route("/api/son", get(api_son))
@@ -273,6 +274,13 @@ async fn accueil(State(etat): State<Etat>, headers: HeaderMap) -> Response {
         return Html(page::login()).into_response();
     }
     Html(page::index()).into_response()
+}
+
+async fn antenne_page(State(etat): State<Etat>, headers: HeaderMap) -> Response {
+    if !etat.autorise(&headers) {
+        return Html(page::login()).into_response();
+    }
+    Html(page::antenne()).into_response()
 }
 
 /// Dépose le mot de passe dans un biscuit, s'il est bon.
@@ -376,10 +384,15 @@ async fn api_etat(State(etat): State<Etat>, headers: HeaderMap) -> Response {
         .map(|r| r.next_index())
         .unwrap_or_default();
 
+    let freq_hz = statut.map(|s| s.frequency_hz).unwrap_or(0);
+    let dipole = crate::antenna::dipole_setup(freq_hz);
+    let align = &instantané.antenna_alignment;
+    let guide = instantané.antenna_guidance.as_ref();
+
     let corps = serde_json::json!({
         "station": instantané.station,
         "nom": instantané.station_name,
-        "frequence": statut.map(|s| s.frequency_hz).unwrap_or(0),
+        "frequence": freq_hz,
         "frequence_texte": statut.map(|s| format::tuned(s.frequency_hz)).unwrap_or_default(),
         "mode": statut.map(|s| s.mode.label()).unwrap_or(""),
         "bande": statut.map(|s| s.bandwidth_hz).unwrap_or(0.0),
@@ -396,6 +409,26 @@ async fn api_etat(State(etat): State<Etat>, headers: HeaderMap) -> Response {
         "auditeurs": etat.link.listeners(),
         "son_prochain": prochain,
         "source": statut.map(|s| s.source.clone()).unwrap_or_default(),
+        "antenne": {
+            "etat": align.state.code(),
+            "etat_libelle": align.state.label(),
+            "tendance": align.trend.code(),
+            "snr_db": align.snr_db,
+            "pic_snr_db": align.peak_snr_db,
+            "bruit_db": align.noise_floor_db,
+            "qualite": align.quality_pct,
+            "consigne": align.instruction,
+            "cap": align.heading_deg,
+            "cap_capteur": align.heading_from_sensor,
+            "ecart_deg": align.angular_error_deg,
+            "historique": align.history,
+            "emetteur": guide.map(|g| g.transmitter_label.clone()),
+            "azimut": guide.map(|g| g.bearing_deg),
+            "axe_dipole": guide.map(|g| g.wire_axis_deg),
+            "axe_libelle": guide.map(|g| g.wire_axis_label.clone()),
+            "distance_km": guide.map(|g| g.distance_km.round() as u32),
+            "dipole_conseil": dipole.summary,
+        },
         "stations": stations,
         "log": instantané
             .log
@@ -518,6 +551,15 @@ async fn api_commande(
         "volume" => Demande::Volume(params.valeur),
         "actualiser" => Demande::Refresh,
         "arreter" => Demande::Stop,
+        "antenne-cap" => Demande::SetAntennaHeading {
+            heading_deg: if params.valeur.is_finite() && params.valeur >= 0.0 {
+                Some(f64::from(params.valeur))
+            } else {
+                None
+            },
+            from_sensor: params.texte == "capteur",
+        },
+        "antenne-raz" => Demande::ResetAntennaPeak,
         "accord" => {
             let mode = Mode::parse(&params.texte).unwrap_or(Mode::Usb);
             Demande::Tune {
