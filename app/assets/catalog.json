@@ -1,9 +1,9 @@
 {
- "version": 5,
- "generated_at": "2026-11-30T15:30:45Z",
+ "version": 6,
+ "generated_at": "2026-12-07T15:25:20Z",
  "source": "https://calendar2.priyom.org/events",
  "window_days": 14,
- "events_seen": 1463,
+ "events_seen": 1457,
  "stations": [
   {
    "id": "Baron-78",
@@ -257,7 +257,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-20",
    "family": "english",
    "voice": "Male",
    "location": "Moscow, Russia; Orenburg, Russia; Smolensk, Russia; Chita, Russia",
@@ -413,7 +413,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-19",
    "family": "english",
    "voice": "Male",
    "location": "Moscow, Russia",
@@ -1196,7 +1196,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "family": "english",
    "voice": "Female",
    "location": "52°25'46\"N 20°52'53\"E (Warsaw, Poland)",
@@ -1845,7 +1845,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia; Orenburg, Russia; Chita, Russia; Havana, Cuba",
@@ -1901,6 +1901,20 @@
      "seen": 4
     },
     {
+     "frequency_khz": 8196,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 8305,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
      "frequency_khz": 8800,
      "mode": "USB",
      "bandwidth_hz": 2700,
@@ -1944,6 +1958,13 @@
     },
     {
      "frequency_khz": 18978,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 19972,
      "mode": "USB",
      "bandwidth_hz": 2700,
      "squelch": false,
@@ -2030,6 +2051,20 @@
     },
     {
      "weekday": 1,
+     "utc": "06:15",
+     "frequency_khz": 8305,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "06:35",
+     "frequency_khz": 19972,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 1,
      "utc": "08:35",
      "frequency_khz": 17120,
      "mode": "USB",
@@ -2107,6 +2142,27 @@
     },
     {
      "weekday": 3,
+     "utc": "06:15",
+     "frequency_khz": 8305,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
+     "utc": "06:35",
+     "frequency_khz": 19972,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
+     "utc": "07:00",
+     "frequency_khz": 8196,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
      "utc": "07:35",
      "frequency_khz": 8800,
      "mode": "USB",
@@ -2123,6 +2179,13 @@
      "weekday": 3,
      "utc": "09:15",
      "frequency_khz": 5946,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 4,
+     "utc": "07:00",
+     "frequency_khz": 8196,
      "mode": "USB",
      "count": 2
     },
@@ -2151,7 +2214,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "F06",
@@ -2241,7 +2304,35 @@
      "seen": 4
     },
     {
+     "frequency_khz": 10382,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 10583,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 4
+    },
+    {
      "frequency_khz": 12184,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 12223,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 14164,
      "mode": "RTTY",
      "bandwidth_hz": 1000,
      "squelch": false,
@@ -2276,6 +2367,13 @@
      "seen": 2
     },
     {
+     "frequency_khz": 6815,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 2
+    },
+    {
      "frequency_khz": 7337,
      "mode": "RTTY",
      "bandwidth_hz": 1000,
@@ -2284,6 +2382,13 @@
     },
     {
      "frequency_khz": 7362,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 2
+    },
+    {
+     "frequency_khz": 8075,
      "mode": "RTTY",
      "bandwidth_hz": 1000,
      "squelch": false,
@@ -2544,6 +2649,48 @@
      "count": 2
     },
     {
+     "weekday": 0,
+     "utc": "14:00",
+     "frequency_khz": 10583,
+     "mode": "RTTY",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "14:00",
+     "frequency_khz": 14164,
+     "mode": "RTTY",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "14:15",
+     "frequency_khz": 12223,
+     "mode": "RTTY",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "14:30",
+     "frequency_khz": 10382,
+     "mode": "RTTY",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "00:40",
+     "frequency_khz": 8075,
+     "mode": "RTTY",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "00:50",
+     "frequency_khz": 6815,
+     "mode": "RTTY",
+     "count": 2
+    },
+    {
      "weekday": 1,
      "utc": "01:00",
      "frequency_khz": 17532,
@@ -2624,6 +2771,34 @@
      "weekday": 1,
      "utc": "12:20",
      "frequency_khz": 5789,
+     "mode": "RTTY",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "14:00",
+     "frequency_khz": 10583,
+     "mode": "RTTY",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "14:00",
+     "frequency_khz": 14164,
+     "mode": "RTTY",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "14:15",
+     "frequency_khz": 12223,
+     "mode": "RTTY",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "14:30",
+     "frequency_khz": 10382,
      "mode": "RTTY",
      "count": 2
     },
@@ -2988,7 +3163,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia; Orenburg, Russia; Chita, Russia; Havana, Cuba",
@@ -3163,7 +3338,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-17",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia",
@@ -3900,7 +4075,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-20",
    "family": "morse",
    "voice": "N/A",
    "location": "Russia",
@@ -4424,6 +4599,13 @@
      "seen": 4
     },
     {
+     "frequency_khz": 7534,
+     "mode": "CW",
+     "bandwidth_hz": 500,
+     "squelch": false,
+     "seen": 4
+    },
+    {
      "frequency_khz": 7795,
      "mode": "CW",
      "bandwidth_hz": 500,
@@ -4431,7 +4613,35 @@
      "seen": 4
     },
     {
+     "frequency_khz": 8134,
+     "mode": "CW",
+     "bandwidth_hz": 500,
+     "squelch": false,
+     "seen": 4
+    },
+    {
      "frequency_khz": 8187,
+     "mode": "CW",
+     "bandwidth_hz": 500,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 9134,
+     "mode": "CW",
+     "bandwidth_hz": 500,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 9322,
+     "mode": "CW",
+     "bandwidth_hz": 500,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 10319,
      "mode": "CW",
      "bandwidth_hz": 500,
      "squelch": false,
@@ -4473,27 +4683,6 @@
      "seen": 4
     },
     {
-     "frequency_khz": 7534,
-     "mode": "CW",
-     "bandwidth_hz": 500,
-     "squelch": false,
-     "seen": 3
-    },
-    {
-     "frequency_khz": 8134,
-     "mode": "CW",
-     "bandwidth_hz": 500,
-     "squelch": false,
-     "seen": 3
-    },
-    {
-     "frequency_khz": 9134,
-     "mode": "CW",
-     "bandwidth_hz": 500,
-     "squelch": false,
-     "seen": 3
-    },
-    {
      "frequency_khz": 10713,
      "mode": "CW",
      "bandwidth_hz": 500,
@@ -4513,27 +4702,6 @@
      "bandwidth_hz": 500,
      "squelch": false,
      "seen": 2
-    },
-    {
-     "frequency_khz": 7946,
-     "mode": "CW",
-     "bandwidth_hz": 500,
-     "squelch": false,
-     "seen": 1
-    },
-    {
-     "frequency_khz": 9046,
-     "mode": "CW",
-     "bandwidth_hz": 500,
-     "squelch": false,
-     "seen": 1
-    },
-    {
-     "frequency_khz": 10446,
-     "mode": "CW",
-     "bandwidth_hz": 500,
-     "squelch": false,
-     "seen": 1
     }
    ],
    "slots": [
@@ -4618,6 +4786,27 @@
      "weekday": 0,
      "utc": "19:40",
      "frequency_khz": 11526,
+     "mode": "CW",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "23:00",
+     "frequency_khz": 9134,
+     "mode": "CW",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "23:20",
+     "frequency_khz": 8134,
+     "mode": "CW",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "23:40",
+     "frequency_khz": 7534,
      "mode": "CW",
      "count": 2
     },
@@ -4723,6 +4912,20 @@
      "weekday": 2,
      "utc": "20:40",
      "frequency_khz": 5092,
+     "mode": "CW",
+     "count": 2
+    },
+    {
+     "weekday": 2,
+     "utc": "23:30",
+     "frequency_khz": 10319,
+     "mode": "CW",
+     "count": 2
+    },
+    {
+     "weekday": 2,
+     "utc": "23:50",
+     "frequency_khz": 9322,
      "mode": "CW",
      "count": 2
     },
@@ -4998,12 +5201,26 @@
      "frequency_khz": 11526,
      "mode": "CW",
      "count": 2
+    },
+    {
+     "weekday": 6,
+     "utc": "23:30",
+     "frequency_khz": 10319,
+     "mode": "CW",
+     "count": 2
+    },
+    {
+     "weekday": 6,
+     "utc": "23:50",
+     "frequency_khz": 9322,
+     "mode": "CW",
+     "count": 2
     }
    ],
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "family": "morse",
    "voice": "N/A",
    "location": "Moscow, Russia; Khabarovsk, Russia",
@@ -5245,7 +5462,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "family": "morse",
    "voice": "N/A",
    "location": "Moscow, Russia",
@@ -5934,7 +6151,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-21"
   },
   {
    "id": "P07",
@@ -6074,7 +6291,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-20",
    "family": "digital",
    "voice": "N/A",
    "location": "Russia",
@@ -6396,7 +6613,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "family": "slavic",
    "voice": "Male",
    "location": "Moscow, Russia; Orenburg, Russia; Chita, Russia",
@@ -6794,7 +7011,7 @@
    "status": "inactive",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "family": "slavic",
    "voice": "Female",
    "location": "Warsaw, Poland",
@@ -7426,7 +7643,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-20",
    "family": "other",
    "voice": "Female (Spanish)",
    "location": "Khabarovsk, Russia",
@@ -8808,7 +9025,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "family": "other",
    "voice": "Female (Mandarin Chinese)",
    "location": "Taiwan",
@@ -9123,7 +9340,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "family": "other",
    "voice": "Male, Persian",
    "location": "48°41'26\"N 9°05'12\"E (Stuttgart, Germany)",
@@ -9267,7 +9484,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-18",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia",
@@ -9321,6 +9538,13 @@
      "seen": 4
     },
     {
+     "frequency_khz": 9276,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
      "frequency_khz": 9342,
      "mode": "USB",
      "bandwidth_hz": 2700,
@@ -9329,6 +9553,27 @@
     },
     {
      "frequency_khz": 10197,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 10519,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 12164,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 14371,
      "mode": "USB",
      "bandwidth_hz": 2700,
      "squelch": false,
@@ -9349,7 +9594,21 @@
      "seen": 4
     },
     {
+     "frequency_khz": 14983,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
      "frequency_khz": 15914,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 16069,
      "mode": "USB",
      "bandwidth_hz": 2700,
      "squelch": false,
@@ -9377,7 +9636,28 @@
      "seen": 4
     },
     {
+     "frequency_khz": 16341,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 17419,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
      "frequency_khz": 17431,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 18049,
      "mode": "USB",
      "bandwidth_hz": 2700,
      "squelch": false,
@@ -9396,32 +9676,32 @@
      "bandwidth_hz": 2700,
      "squelch": false,
      "seen": 4
-    },
-    {
-     "frequency_khz": 10447,
-     "mode": "USB",
-     "bandwidth_hz": 2700,
-     "squelch": false,
-     "seen": 1
-    },
-    {
-     "frequency_khz": 12137,
-     "mode": "USB",
-     "bandwidth_hz": 2700,
-     "squelch": false,
-     "seen": 1
-    },
-    {
-     "frequency_khz": 13382,
-     "mode": "USB",
-     "bandwidth_hz": 2700,
-     "squelch": false,
-     "seen": 1
     }
    ],
    "slots": [
     {
      "weekday": 0,
+     "utc": "08:00",
+     "frequency_khz": 14983,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "08:20",
+     "frequency_khz": 16341,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "08:40",
+     "frequency_khz": 17419,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 0,
      "utc": "09:10",
      "frequency_khz": 18391,
      "mode": "USB",
@@ -9438,6 +9718,27 @@
      "weekday": 0,
      "utc": "09:50",
      "frequency_khz": 16146,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "16:00",
+     "frequency_khz": 12164,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "16:20",
+     "frequency_khz": 10519,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "16:40",
+     "frequency_khz": 9276,
      "mode": "USB",
      "count": 2
     },
@@ -9485,6 +9786,27 @@
     },
     {
      "weekday": 2,
+     "utc": "08:00",
+     "frequency_khz": 14983,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 2,
+     "utc": "08:20",
+     "frequency_khz": 16341,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 2,
+     "utc": "08:40",
+     "frequency_khz": 17419,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 2,
      "utc": "09:10",
      "frequency_khz": 18391,
      "mode": "USB",
@@ -9501,6 +9823,27 @@
      "weekday": 2,
      "utc": "09:50",
      "frequency_khz": 16146,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 2,
+     "utc": "11:00",
+     "frequency_khz": 18049,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 2,
+     "utc": "11:20",
+     "frequency_khz": 16069,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 2,
+     "utc": "11:40",
+     "frequency_khz": 14371,
      "mode": "USB",
      "count": 2
     },
@@ -9543,6 +9886,27 @@
      "weekday": 3,
      "utc": "09:40",
      "frequency_khz": 14678,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
+     "utc": "11:00",
+     "frequency_khz": 18049,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
+     "utc": "11:20",
+     "frequency_khz": 16069,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
+     "utc": "11:40",
+     "frequency_khz": 14371,
      "mode": "USB",
      "count": 2
     },
@@ -9627,6 +9991,27 @@
      "weekday": 5,
      "utc": "09:40",
      "frequency_khz": 14678,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 5,
+     "utc": "16:00",
+     "frequency_khz": 12164,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 5,
+     "utc": "16:20",
+     "frequency_khz": 10519,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 5,
+     "utc": "16:40",
+     "frequency_khz": 9276,
      "mode": "USB",
      "count": 2
     }
@@ -9634,7 +10019,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia",
@@ -9659,6 +10044,48 @@
    "variants": [],
    "targets": [],
    "presets": [
+    {
+     "frequency_khz": 14961,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 8
+    },
+    {
+     "frequency_khz": 15861,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 8
+    },
+    {
+     "frequency_khz": 16261,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 8
+    },
+    {
+     "frequency_khz": 18261,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 8
+    },
+    {
+     "frequency_khz": 19261,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 8
+    },
+    {
+     "frequency_khz": 19461,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 8
+    },
     {
      "frequency_khz": 14944,
      "mode": "USB",
@@ -9703,6 +10130,90 @@
     }
    ],
    "slots": [
+    {
+     "weekday": 0,
+     "utc": "06:00",
+     "frequency_khz": 19461,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "06:10",
+     "frequency_khz": 19261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "06:20",
+     "frequency_khz": 18261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "06:30",
+     "frequency_khz": 16261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "06:40",
+     "frequency_khz": 15861,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 0,
+     "utc": "06:50",
+     "frequency_khz": 14961,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "06:00",
+     "frequency_khz": 19461,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "06:10",
+     "frequency_khz": 19261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "06:20",
+     "frequency_khz": 18261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "06:30",
+     "frequency_khz": 16261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "06:40",
+     "frequency_khz": 15861,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 1,
+     "utc": "06:50",
+     "frequency_khz": 14961,
+     "mode": "USB",
+     "count": 2
+    },
     {
      "weekday": 1,
      "utc": "13:00",
@@ -9742,6 +10253,90 @@
      "weekday": 1,
      "utc": "13:50",
      "frequency_khz": 14944,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
+     "utc": "06:00",
+     "frequency_khz": 19461,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
+     "utc": "06:10",
+     "frequency_khz": 19261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
+     "utc": "06:20",
+     "frequency_khz": 18261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
+     "utc": "06:30",
+     "frequency_khz": 16261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
+     "utc": "06:40",
+     "frequency_khz": 15861,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 3,
+     "utc": "06:50",
+     "frequency_khz": 14961,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 4,
+     "utc": "06:00",
+     "frequency_khz": 19461,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 4,
+     "utc": "06:10",
+     "frequency_khz": 19261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 4,
+     "utc": "06:20",
+     "frequency_khz": 18261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 4,
+     "utc": "06:30",
+     "frequency_khz": 16261,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 4,
+     "utc": "06:40",
+     "frequency_khz": 15861,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 4,
+     "utc": "06:50",
+     "frequency_khz": 14961,
      "mode": "USB",
      "count": 2
     },
@@ -9791,7 +10386,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia",
