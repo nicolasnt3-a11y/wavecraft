@@ -1492,6 +1492,19 @@
    "url": "https://priyom.org/number-stations/morse/m97"
   },
   {
+   "id": "Not assigned",
+   "name": "Chinese Timestamp Station",
+   "family": "china",
+   "status": "active",
+   "voice": "Live male or female reading, Chinese",
+   "mode": "USB",
+   "location": "China",
+   "frequencies_khz": [],
+   "counterparts": [],
+   "summary": "First reported in 2011, it consists of both programmed software and live transmissions, male and female operators were all reported, in some cases multiple operators can be heard.",
+   "url": "https://priyom.org/military-stations/china/vc05"
+  },
+  {
    "id": "Overload",
    "name": "Overload",
    "family": "belarus",

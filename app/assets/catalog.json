@@ -1,9 +1,9 @@
 {
- "version": 6,
- "generated_at": "2026-12-07T15:25:20Z",
+ "version": 7,
+ "generated_at": "2026-12-14T20:56:53Z",
  "source": "https://calendar2.priyom.org/events",
  "window_days": 14,
- "events_seen": 1457,
+ "events_seen": 1435,
  "stations": [
   {
    "id": "Baron-78",
@@ -257,7 +257,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-27",
    "family": "english",
    "voice": "Male",
    "location": "Moscow, Russia; Orenburg, Russia; Smolensk, Russia; Chita, Russia",
@@ -413,7 +413,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-26",
    "family": "english",
    "voice": "Male",
    "location": "Moscow, Russia",
@@ -1196,7 +1196,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "family": "english",
    "voice": "Female",
    "location": "52°25'46\"N 20°52'53\"E (Warsaw, Poland)",
@@ -1845,7 +1845,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia; Orenburg, Russia; Chita, Russia; Havana, Cuba",
@@ -1923,6 +1923,13 @@
     },
     {
      "frequency_khz": 12089,
+     "mode": "USB",
+     "bandwidth_hz": 2700,
+     "squelch": false,
+     "seen": 4
+    },
+    {
+     "frequency_khz": 12815,
      "mode": "USB",
      "bandwidth_hz": 2700,
      "squelch": false,
@@ -2065,6 +2072,13 @@
     },
     {
      "weekday": 1,
+     "utc": "08:10",
+     "frequency_khz": 12815,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 1,
      "utc": "08:35",
      "frequency_khz": 17120,
      "mode": "USB",
@@ -2198,6 +2212,13 @@
     },
     {
      "weekday": 4,
+     "utc": "08:50",
+     "frequency_khz": 12815,
+     "mode": "USB",
+     "count": 2
+    },
+    {
+     "weekday": 4,
      "utc": "09:30",
      "frequency_khz": 6304,
      "mode": "USB",
@@ -2214,7 +2235,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-28"
   },
   {
    "id": "F06",
@@ -2521,6 +2542,20 @@
      "seen": 2
     },
     {
+     "frequency_khz": 4475,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 1
+    },
+    {
+     "frequency_khz": 5093,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 1
+    },
+    {
      "frequency_khz": 5463,
      "mode": "RTTY",
      "bandwidth_hz": 1000,
@@ -2535,7 +2570,35 @@
      "seen": 1
     },
     {
+     "frequency_khz": 6825,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 1
+    },
+    {
      "frequency_khz": 7379,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 1
+    },
+    {
+     "frequency_khz": 9356,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 1
+    },
+    {
+     "frequency_khz": 10461,
+     "mode": "RTTY",
+     "bandwidth_hz": 1000,
+     "squelch": false,
+     "seen": 1
+    },
+    {
+     "frequency_khz": 11572,
      "mode": "RTTY",
      "bandwidth_hz": 1000,
      "squelch": false,
@@ -3163,7 +3226,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia; Orenburg, Russia; Chita, Russia; Havana, Cuba",
@@ -3338,7 +3401,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-24",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia",
@@ -4075,7 +4138,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-27",
    "family": "morse",
    "voice": "N/A",
    "location": "Russia",
@@ -4655,6 +4718,13 @@
      "seen": 4
     },
     {
+     "frequency_khz": 11481,
+     "mode": "CW",
+     "bandwidth_hz": 500,
+     "squelch": false,
+     "seen": 4
+    },
+    {
      "frequency_khz": 12154,
      "mode": "CW",
      "bandwidth_hz": 500,
@@ -4912,6 +4982,13 @@
      "weekday": 2,
      "utc": "20:40",
      "frequency_khz": 5092,
+     "mode": "CW",
+     "count": 2
+    },
+    {
+     "weekday": 2,
+     "utc": "23:10",
+     "frequency_khz": 11481,
      "mode": "CW",
      "count": 2
     },
@@ -5204,6 +5281,13 @@
     },
     {
      "weekday": 6,
+     "utc": "23:10",
+     "frequency_khz": 11481,
+     "mode": "CW",
+     "count": 2
+    },
+    {
+     "weekday": 6,
      "utc": "23:30",
      "frequency_khz": 10319,
      "mode": "CW",
@@ -5220,7 +5304,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "family": "morse",
    "voice": "N/A",
    "location": "Moscow, Russia; Khabarovsk, Russia",
@@ -5462,7 +5546,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "family": "morse",
    "voice": "N/A",
    "location": "Moscow, Russia",
@@ -5661,6 +5745,25 @@
    "counterparts": [
     "V30"
    ],
+   "continuous": false
+  },
+  {
+   "id": "Not assigned",
+   "variants": [],
+   "targets": [],
+   "presets": [],
+   "slots": [],
+   "first_seen": "",
+   "last_seen": "",
+   "notes": "",
+   "name": "Chinese Timestamp Station",
+   "family": "china",
+   "status": "active",
+   "voice": "Live male or female reading, Chinese",
+   "location": "China",
+   "summary": "First reported in 2011, it consists of both programmed software and live transmissions, male and female operators were all reported, in some cases multiple operators can be heard.",
+   "url": "https://priyom.org/military-stations/china/vc05",
+   "counterparts": [],
    "continuous": false
   },
   {
@@ -6151,7 +6254,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-28"
   },
   {
    "id": "P07",
@@ -6291,7 +6394,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-27",
    "family": "digital",
    "voice": "N/A",
    "location": "Russia",
@@ -6613,7 +6716,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "family": "slavic",
    "voice": "Male",
    "location": "Moscow, Russia; Orenburg, Russia; Chita, Russia",
@@ -7011,7 +7114,7 @@
    "status": "inactive",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "family": "slavic",
    "voice": "Female",
    "location": "Warsaw, Poland",
@@ -7643,7 +7746,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-27",
    "family": "other",
    "voice": "Female (Spanish)",
    "location": "Khabarovsk, Russia",
@@ -9025,7 +9128,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "family": "other",
    "voice": "Female (Mandarin Chinese)",
    "location": "Taiwan",
@@ -9484,7 +9587,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-25",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia",
@@ -10019,7 +10122,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia",
@@ -10386,7 +10489,7 @@
    "status": "active",
    "notes": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-28",
    "family": "digital",
    "voice": "N/A",
    "location": "Moscow, Russia",
